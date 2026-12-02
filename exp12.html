@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Viewport for Laptop and Responsive Screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Portfolio</title>
+
+    <style>
+
+        /* ELEMENT SELECTOR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            color: #263445;
+            line-height: 1.6;
+        }
+
+        /* NAVIGATION BAR */
+        header {
+            background-color: #10243e;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+        }
+
+        /* CLASS SELECTOR */
+        .container {
+            width: 86%;
+            max-width: 1250px;
+            margin: 35px auto;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #10243e, #2563a6);
+            color: white;
+            padding: 50px;
+            border-radius: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            color: #dbeafe;
+        }
+
+        .profile-icon {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background-color: #38bdf8;
+            color: #10243e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        /* ID SELECTOR */
+        #student-details {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 25px;
+        }
+
+        #student-details h2 {
+            color: #164e86;
+            margin-bottom: 18px;
+        }
+
+        /* COMBINED SELECTOR */
+        .details p {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+
+        .details strong {
+            color: #10243e;
+        }
+
+        /* ATTRIBUTE SELECTOR */
+        input[type="email"] {
+            padding: 12px;
+            width: 100%;
+            border: 1px solid #94a3b8;
+            border-radius: 6px;
+            margin-top: 8px;
+        }
+
+        /* SKILLS SECTION */
+        .section-title {
+            margin: 30px 0 15px;
+            color: #164e86;
+        }
+
+        .skills {
+            display: flex;
+            gap: 20px;
+        }
+
+        .skill-card {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 1;
+            text-align: center;
+            border-bottom: 4px solid #38bdf8;
+        }
+
+        .skill-card h3 {
+            color: #164e86;
+            margin-bottom: 8px;
+        }
+
+        /* SPECIFICITY DEMONSTRATION */
+        p {
+            color: red;
+        }
+
+        .highlight {
+            color: purple;
+        }
+
+        #priority {
+            color: #e07818;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #10243e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        /* RESPONSIVE VIEWPORT */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 25px;
+            }
+
+            .skills {
+                flex-direction: column;
+            }
+
+            nav a {
+                margin-left: 8px;
+                font-size: 13px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>MY PORTFOLIO</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#student-details">Profile</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div>
+                <h1>Hello, I'm Tamanna!</h1>
+                <p>B.Tech Computer Science Engineering Student</p>
+                <p>Passionate about technology, creativity and innovation.</p>
+            </div>
+
+            <div class="profile-icon">
+                T
+            </div>
+
+        </section>
+
+        <!-- STUDENT DETAILS -->
+        <section id="student-details" class="details">
+
+            <h2>Academic Profile</h2>
+
+            <p><strong>Name:</strong> Tamanna</p>
+            <p><strong>Course:</strong> B.Tech CSE</p>
+            <p><strong>Year:</strong> First Year</p>
+            <p><strong>University:</strong> Chitkara University</p>
+            <p><strong>Interests:</strong> Web Development and AI</p>
+
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+
+            <h2 class="section-title">Technical Skills</h2>
+
+            <div class="skills">
+
+                <div class="skill-card">
+                    <h3>HTML</h3>
+                    <p>Webpage Structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>C Programming</h3>
+                    <p>Programming Fundamentals</p>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Python</h3>
+                    <p>Programming and Logic</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SPECIFICITY -->
+        <section id="student-details">
+
+            <h2>CSS Specificity Demonstration</h2>
+
+            <p>Element Selector: Red color</p>
+
+            <p class="highlight">
+                Class Selector: Purple color
+            </p>
+
+            <p class="highlight" id="priority">
+                ID Selector: Orange color
+            </p>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="details">
+
+            <h2>Contact Information</h2>
+
+            <label for="email">Email Address</label>
+
+            <input type="email" id="email"
+                   placeholder="Enter your email address">
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Tamanna | Student Portfolio</p>
+        <p>Designed using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>

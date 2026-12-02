@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal - Chitkara - Improved</title>
+    <style>
+        body { font-family: Arial; margin: 0; background: #f2f2f2; }
+        header { background: #cc0000; color: white; padding: 15px; text-align: center; }
+        nav { background: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 12px; text-decoration: none; }
+        nav a:hover { color: yellow; }
+        .box { background: white; margin: 15px; padding: 15px; border: 1px solid #ccc; border-radius: 5px; }
+        h2 { color: #cc0000; border-bottom: 2px solid #ffcccc; padding-bottom: 5px; }
+        label { display: block; margin-top: 10px; font-weight: bold; }
+        input, select, textarea { width: 90%; padding: 6px; border: 1px solid #777; }
+        button { background: #cc0000; color: white; border: none; padding: 8px 15px; margin-top: 8px; cursor: pointer; }
+        button:hover { background: #990000; }
+        th { background: #cc0000; color: white; }
+        th, td { border: 1px solid #ccc; padding: 6px; }
+        .success { background: #d4edda; color: green; padding: 8px; border: 1px solid green; margin-top: 10px; }
+        .notice { background: #fff3cd; color: #856404; padding: 8px; border: 1px solid #ffeeba; margin-top: 10px; }
+        footer { background: #333; color: white; text-align: center; padding: 10px; }
+       
+        .progress { background: #e0e0e0; border-radius: 10px; height: 18px; width: 90%; }
+        .progress-bar { background: #cc0000; height: 18px; border-radius: 10px; text-align: center; color: white; font-size: 12px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Chitkara_Logo.jpg" 
+         alt="Chitkara University Logo" width="140" style="background:white; padding:4px; border-radius:4px;">
+    <h1>Chitkara University - Student Portal</h1>
+    <p>Welcome, Rohan Sharma | B.Tech CSE 3rd Year</p>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#courses">My Courses</a>
+    <a href="#attendance">Attendance</a>
+    <a href="#assignments">Assignments</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<main>
+
+    <section class="box" id="dashboard">
+        <h2>Dashboard - Overview</h2>
+        <article>
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Student profile photo icon" width="60">
+            <p><b>Name:</b> Rohan Sharma | <b>ID:</b> 211099XXXX | <b>CGPA:</b> 8.2</p>
+        </article>
+
+        <!-- NEW FEATURE 1: Progress Bar -->
+        <h3>Semester Progress</h3>
+        <p>Course Completion:</p>
+        <div class="progress">
+            <div class="progress-bar" style="width:65%;">65%</div>
+        </div>
+
+        <!-- NEW FEATURE 2: Notice Board -->
+        <div class="notice">
+            <b>📢 Notice:</b> Mid-Term Exams from 20th Nov. Last date for fee submission is 18th Nov.
+        </div>
+    </section>
+
+    <!-- COURSES - Same -->
+    <section class="box" id="courses">
+        <h2>My Courses</h2>
+        <table border="1" style="width:100%; border-collapse:collapse;">
+            <tr><th>Code</th><th>Subject</th><th>Faculty</th><th>Status</th></tr>
+            <tr><td>CS301</td><td>Data Structures</td><td>Dr. Sharma</td><td>✅ Completed</td></tr>
+            <tr><td>CS302</td><td>DBMS</td><td>Prof. Kaur</td><td>📚 Ongoing</td></tr>
+            <tr><td>CS303</td><td>Web Technology</td><td>Prof. Verma</td><td>📚 Ongoing</td></tr>
+        </table>
+    </section>
+
+    <!-- NEW FEATURE 3: Attendance Section -->
+    <section class="box" id="attendance">
+        <h2>Attendance Tracker</h2>
+        <table border="1" style="width:100%; border-collapse:collapse;">
+            <tr><th>Subject</th><th>Present</th><th>Total</th><th>Percentage</th></tr>
+            <tr><td>Data Structures</td><td>32</td><td>40</td><td>80%</td></tr>
+            <tr><td>DBMS</td><td>28</td><td>40</td><td>70% - Low!</td></tr>
+            <tr><td>Web Technology</td><td>35</td><td>40</td><td>87%</td></tr>
+        </table>
+        <p style="color:red;">Note: Maintain 75% attendance for exam eligibility.</p>
+    </section>
+
+    <!-- ASSIGNMENTS with File Validation Message -->
+    <section class="box" id="assignments">
+        <h2>Assignment Submission</h2>
+        <form>
+            <label for="sub">Select Subject:</label>
+            <select id="sub" required>
+                <option value="">-- Select Subject --</option>
+                <option>Data Structures</option>
+                <option>DBMS</option>
+                <option>Web Technology</option>
+            </select>
+
+            <label for="file">Upload File (PDF only):</label>
+            <input type="file" id="file" accept=".pdf" required>
+
+            <button type="submit">Submit Assignment</button>
+            <button type="reset" style="background:grey;">Clear</button>
+        </form>
+        <div class="success">Success: Assignment submitted on time. No late fee.</div>
+    </section>
+
+    <!-- FEEDBACK - Improved with more options -->
+    <section class="box" id="feedback">
+        <h2>Feedback Form - Improved</h2>
+        <form>
+            <fieldset>
+                <legend>Faculty Feedback</legend>
+
+                <label for="faculty">Faculty Name:</label>
+                <select id="faculty" required>
+                    <option value="">-- Select Faculty --</option>
+                    <option>Dr. Sharma - Data Structures</option>
+                    <option>Prof. Kaur - DBMS</option>
+                    <option>Prof. Verma - Web Tech</option>
+                </select>
+
+                <!-- NEW FEATURE 4: More Rating Options -->
+                <label>Teaching Quality:</label>
+                <input type="radio" id="g1" name="rate" style="width:auto;" required>
+                <label for="g1" style="display:inline; font-weight:normal;">Excellent</label>
+                <input type="radio" id="g2" name="rate" style="width:auto;">
+                <label for="g2" style="display:inline; font-weight:normal;">Good</label>
+                <input type="radio" id="g3" name="rate" style="width:auto;">
+                <label for="g3" style="display:inline; font-weight:normal;">Average</label>
+
+                <label for="suggestion">Suggestions for Improvement:</label>
+                <textarea id="suggestion" rows="3" placeholder="Give suggestions..."></textarea>
+
+                <label for="feedback">Overall Feedback:</label>
+                <textarea id="feedback" rows="3" required placeholder="Write your honest feedback..."></textarea>
+
+                <label for="agree">
+                    <input type="checkbox" id="agree" style="width:auto;" required> I confirm feedback is genuine
+                </label>
+
+                <br>
+                <button type="submit">Submit Feedback</button>
+            </fieldset>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Chitkara University, Rajpura | support@chitkara.edu.in | © 2026</p>
+    <p><a href="mailto:support@chitkara.edu.in" style="color:#ffcccc;">Help & Support</a></p>
+</footer>
+
+</body>
+</html>

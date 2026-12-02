@@ -1,0 +1,41 @@
+/* Class Selector */
+.highlight {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+    padding: 5px;
+    font-size: 18px;
+}
+
+/* ID Selector */
+#special {
+    color: #cc0000;
+    border-left: 5px solid #cc0000;
+    padding-left: 10px;
+    font-style: italic;
+    font-size: 17px;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+    border: 2px solid #cc0000;
+}
+
+/* Pseudo-class Selector */
+.box:hover {
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Typography & Text Styling - External */
+.typography {
+    font-family: 'Times New Roman', serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 1px;
+    word-spacing: 4px;
+    text-transform: lowercase;
+    text-align: left;
+    color: #222;
+    text-shadow: 1px 1px 2px #ccc;
+}
