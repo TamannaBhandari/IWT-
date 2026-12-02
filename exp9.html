@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal - Chitkara University</title>
+    <style>
+        body { font-family: Arial; margin: 0; background: #f2f2f2; }
+        header { background: #000ecc; color: white; padding: 15px; text-align: center; }
+        nav { background: #333; padding: 10px; text-align: center; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; }
+        nav a:hover { text-decoration: underline; }
+        .box {
+            background: white;
+            border: 1px solid #ccc;
+            margin: 20px;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        h2 { color: #0700cc; }
+        input, select, textarea { width: 90%; padding: 7px; margin: 5px 0; }
+        button { padding: 8px 15px; background: #0025cc; color: white; border: none; cursor: pointer; }
+        button:hover { background: #002499; }
+        .success { background: #d4edda; color: green; padding: 10px; border: 1px solid green; margin-top: 10px; }
+        .error { background: #f8d7da; color: rgb(0, 17, 255); padding: 10px; border: 1px solid rgb(0, 8, 255); margin-top: 10px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background: #0014cc; color: white; }
+        footer { background: #333; color: white; text-align: center; padding: 10px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Chitkara University - Student Portal</h1>
+    <p>Welcome, StudentName - CSE 3rd Year</p>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#courses">My Courses</a>
+    <a href="#assignments">Assignments</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<div class="box" id="dashboard">
+    <h2>Dashboard</h2>
+    <p><b>Attendance:</b> 78% | <b>CGPA:</b> 8.2 | <b>Pending Assignments:</b> 3</p>
+    <div style="background:#cce5ff; padding:10px; border:1px solid blue; color:blue;">
+        Info: Mid term exams from 20th Nov. Check timetable.
+    </div>
+</div>
+
+<div class="box" id="courses">
+    <h2>My Courses</h2>
+    <table border="1">
+        <tr><th>Code</th><th>Subject</th><th>Teacher</th><th>Action</th></tr>
+        <tr><td>CS301</td><td>Data Structures</td><td>Dr. Sharma</td><td><button>View</button></td></tr>
+        <tr><td>CS302</td><td>DBMS</td><td>Prof. Kaur</td><td><button>View</button></td></tr>
+        <tr><td>CS303</td><td>Web Technology</td><td>Prof. Verma</td><td><button>View</button></td></tr>
+    </table>
+</div>
+
+<div class="box" id="assignments">
+    <h2>Submit Assignment</h2>
+    <label>Select Subject:</label><br>
+    <select>
+        <option>--Select--</option>
+        <option>Data Structures</option>
+        <option>DBMS</option>
+    </select><br><br>
+    
+    <label>Upload File:</label><br>
+    <input type="file"><br><br>
+    
+    <button onclick="document.getElementById('msg1').style.display='block'">Submit</button>
+    <button style="background:grey;">Cancel</button>
+    
+    <div id="msg1" style="display:none;" class="success">
+        Success! Assignment submitted.
+    </div>
+</div>
+
+<div class="box" id="feedback">
+    <h2>Feedback Form</h2>
+    <form>
+        <label>Faculty Name: *</label><br>
+        <select required>
+            <option value="">--Select--</option>
+            <option>Dr. Sharma</option>
+            <option>Prof. Kaur</option>
+        </select><br><br>
+
+        <label>Rating:</label><br>
+        <input type="radio" name="rate" style="width:auto;"> Good
+        <input type="radio" name="rate" style="width:auto;"> Average
+        <input type="radio" name="rate" style="width:auto;"> Poor
+        <br><br>
+
+        <label>Feedback:</label><br>
+        <textarea rows="3" placeholder="Write feedback here..." required></textarea><br><br>
+
+        <input type="checkbox" style="width:auto;" required> I confirm feedback is genuine<br><br>
+
+        <button type="submit">Submit Feedback</button>
+        <button type="reset" style="background:grey;">Clear</button>
+    </form>
+    
+    <div class="error" style="margin-top:15px;">
+        Error: Please fill all required fields marked with *
+    </div>
+</div>
+
+<footer>
+    <p>Chitkara University, Rajpura | support@chitkara.edu.in | 2026</p>
+</footer>
+
+</body>
+</html>

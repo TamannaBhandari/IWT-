@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration - With Validation - Chitkara University</title>
+</head>
+<body>
+
+<header>
+    <table width="100%">
+        <tr>
+            <td align="center"><h1>Registration Portal 2026</h1><p>With HTML5 Validation</p></td>
+        </tr>
+    </table>
+</header>
+
+<section>
+    <h2>Student Registration Form (Validated)</h2>
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend><b>Personal Details</b></legend>
+
+            <label for="fullname">Full Name: * (Only letters, 3-30 chars)</label><br>
+            <input type="text" id="fullname" name="fullname" 
+                   required 
+                   minlength="3" 
+                   maxlength="30" 
+                   pattern="[A-Za-z ]+" 
+                   title="Only alphabets and spaces allowed, 3-30 characters"
+                   placeholder="Ex: Rohan Sharma"><br><br>
+
+            <label for="email">Email ID: * (email validation)</label><br>
+            <input type="email" id="email" name="email" 
+                   required 
+                   placeholder="example@gmail.com"
+                   title="Enter valid email with @ and domain"><br><br>
+
+            <label for="phone">Phone Number: * (10 digits, pattern)</label><br>
+            <input type="tel" id="phone" name="phone" 
+                   required 
+                   pattern="[6-9][0-9]{9}" 
+                   maxlength="10" 
+                   minlength="10"
+                   title="Enter 10 digit number starting with 6-9"
+                   placeholder="9876543210"><br><br>
+
+            <label for="username">Username: * (5-15 chars, alphanumeric)</label><br>
+            <input type="text" id="username" name="username"
+                   required
+                   minlength="5"
+                   maxlength="15"
+                   pattern="[A-Za-z0-9_]+"
+                   title="5-15 chars, only letters, numbers and underscore"
+                   placeholder="rohan_123"><br><br>
+
+            <label for="dob">Date of Birth: * (min max)</label><br>
+            <input type="date" id="dob" name="dob" 
+                   required 
+                   min="2000-01-01" 
+                   max="2008-12-31"
+                   title="Age must be between 18-26 years for admission"><br><br>
+
+            <label for="age">Age: * (min max number)</label><br>
+            <input type="number" id="age" name="age" 
+                   required 
+                   min="17" 
+                   max="25" 
+                   placeholder="17-25"><br><br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend><b>Account Security</b></legend>
+
+            <label for="password">Password: * (minlength 8, pattern)</label><br>
+            <input type="password" id="password" name="password"
+                   required
+                   minlength="8"
+                   maxlength="20"
+                   pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+                   title="Min 8 chars, must contain 1 uppercase, 1 lowercase, 1 number"
+                   placeholder="Min 8 chars, 1 Uppercase, 1 Number"><br><br>
+
+            <label for="pin">Postal Pincode: * (6 digits pattern)</label><br>
+            <input type="text" id="pin" name="pin"
+                   required
+                   pattern="[0-9]{6}"
+                   maxlength="6"
+                   minlength="6"
+                   title="Enter 6 digit pincode"
+                   placeholder="140401"><br><br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend><b>Gender & Skills (Required Validation)</b></legend>
+
+            <label>Gender: *</label><br>
+            <input type="radio" id="male" name="gender" value="Male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female" required>
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="gender" value="Other" required>
+            <label for="other">Other</label><br><br>
+
+            <label>Select at least one skill: (checkbox)</label><br>
+            <input type="checkbox" id="html" name="skills" value="HTML"> HTML
+            <input type="checkbox" id="java" name="skills" value="Java"> Java
+            <input type="checkbox" id="python" name="skills" value="Python"> Python<br><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to Terms & Conditions * (required)</label><br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend><b>Academic & Other Details</b></legend>
+
+            <label for="course">Select Course: * (required dropdown)</label><br>
+            <select id="course" name="course" required>
+                <option value="">-- Select --</option>
+                <option value="BTech">B.Tech CSE</option>
+                <option value="BCA">BCA</option>
+                <option value="MCA">MCA</option>
+            </select><br><br>
+
+            <label for="percent">12th Percentage: * (min max 0-100)</label><br>
+            <input type="number" id="percent" name="percent"
+                   required
+                   min="50"
+                   max="100"
+                   step="0.01"
+                   placeholder="60-100"><br><br>
+
+            <label for="website">LinkedIn/Portfolio URL: (url validation)</label><br>
+            <input type="url" id="website" name="website"
+                   placeholder="https://linkedin.com/in/yourname"><br><br>
+
+            <label for="cgpa">Expected CGPA (range 0-10):</label><br>
+            <input type="range" id="cgpa" name="cgpa"
+                   min="0" max="10" value="7" step="0.1"
+                   oninput="this.nextElementSibling.value = this.value">
+            <output>7</output><br><br>
+
+            <label for="address">Address: * (required + maxlength 200)</label><br>
+            <textarea id="address" name="address"
+                      required
+                      minlength="10"
+                      maxlength="200"
+                      rows="4" cols="40"
+                      placeholder="Min 10 chars, max 200 chars"></textarea><br><br>
+        </fieldset>
+        <br>
+
+        <input type="submit" value="Register Now">
+        <input type="reset" value="Reset">
+
+    </form>
+</section>
+
+<footer>
+    <br><p><b>Validation Attributes Used:</b> required, pattern, min, max, minlength, maxlength, type="email", type="url", type="number", type="date", type="tel"</p>
+</footer>
+
+</body>
+</html>
